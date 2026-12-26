@@ -112,6 +112,7 @@
 <li><strong>Export:</strong> the Export button in your profile creates a backup file (JSON) on your device. It contains your wardrobe items, gifts, memories, events, birthdays, categories and profile, including their photos. You decide where to keep it and whether to share it. The file is not encrypted, so anyone who has it can read it.</li>
 <li><strong>Import:</strong> the Import button reads a backup file you choose and replaces the matching data in the app. The file is read on your device and is not uploaded.</li>
 <li><strong>ZIP download of memories:</strong> the download button on a memory folder creates a ZIP file of that folder's photos on your device.</li>
+<li><strong>In the Android app:</strong> Export and the ZIP download write the file to the app's private temporary (cache) folder on your phone and open Android's share screen. You choose where it goes, for example your Files app, Google Drive, or a chat. If you close the share screen, the file is not sent anywhere. The temporary copy stays inside the app, and Android may clear it at any time.</li>
 </ul>
 <p>We never receive these files. They only go where you send them.</p>
 <hr>
@@ -131,7 +132,7 @@
 <li>No analytics or crash reporting code is included.</li>
 <li>No cookies are used.</li>
 <li>The advertising ID is not used.</li>
-<li>No third-party SDKs are included. The Android app is built only with Capacitor (the open-source layer that runs the app on Android), its Splash Screen and Status Bar plugins, and standard Android (AndroidX) libraries. None of them collects data.</li>
+<li>No third-party SDKs are included. The Android app is built only with Capacitor (the open-source layer that runs the app on Android), its Splash Screen, Status Bar, Filesystem and Share plugins (with the open-source Ionic file library and Kotlin coroutines library that the Filesystem plugin uses), and standard Android (AndroidX) libraries. None of them collects data.</li>
 </ul>
 <hr>
 <h2 id="sharing">Data sharing and selling</h2>
